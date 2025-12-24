@@ -1,0 +1,12 @@
+body {
+  margin: 0;
+  background: black;
+  color: #00ff9c;
+  font-family: monospace;
+}
+
+#boot {
+  padding: 15px;
+  height: 100vh;
+  box-sizing: border-box;
+}

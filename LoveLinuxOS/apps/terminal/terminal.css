@@ -1,0 +1,30 @@
+body {
+  margin: 0;
+  background: black;
+  color: #00ff9c;
+  font-family: monospace;
+}
+
+#terminal {
+  padding: 10px;
+  height: 100vh;
+  box-sizing: border-box;
+  overflow-y: auto;
+}
+
+#input-line {
+  display: flex;
+}
+
+#prompt {
+  margin-right: 5px;
+}
+
+input {
+  flex: 1;
+  background: transparent;
+  border: none;
+  outline: none;
+  color: #00ff9c;
+  font-family: monospace;
+}

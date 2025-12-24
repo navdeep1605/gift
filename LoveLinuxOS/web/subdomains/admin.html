@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Admin Login</title>
+</head>
+<body>
+
+<h2>Admin Login</h2>
+
+<p>Hint: admin is the real owner of deep's heart</p>
+<p>Password hint: You are a hacker's wife, aren't you?</p>
+
+<input id="u" placeholder="Username"><br><br>
+<input id="p" type="password" placeholder="Password"><br><br>
+<button onclick="login()">Login</button>
+
+<p id="msg"></p>
+
+<script>
+function login() {
+  const u = document.getElementById("u").value;
+  const p = document.getElementById("p").value;
+
+  if (u === "aarti" && p === "navdeep") {
+    document.body.innerHTML = `
+      <h2>FLAG: flag{you_logged_into_my_heart}</h2>
+      <p>Hint: Try SSH access in the terminal ❤️</p>
+    `;
+  } else {
+    document.getElementById("msg").innerText = "Access denied";
+  }
+}
+</script>
+
+</body>
+</html>

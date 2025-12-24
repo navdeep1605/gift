@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head background="icons/back.png">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LoveLinuxOS Desktop</title>
+<link rel="stylesheet" href="desktop.css">
+</head>
+<body>
+
+<div id="desktop">
+
+  <div class="icon" onclick="openApp('terminal')">
+    <img src="icons/terminal.png">
+    <span>Terminal</span>
+  </div>
+
+  <div class="icon" onclick="openApp('browser')">
+    <img src="icons/browser.jpg">
+    <span>Browser</span>
+  </div>
+
+  <div class="icon" onclick="openApp('files')">
+    <img src="icons/files.jpg">
+    <span>Files</span>
+  </div>
+
+</div>
+
+<div id="window" class="hidden">
+  <div id="titlebar">
+    <span id="title"></span>
+    <button onclick="closeApp()">✖</button>
+  </div>
+  <iframe id="frame"></iframe>
+</div>
+
+<script src="desktop.js"></script>
+</body>
+</html>
